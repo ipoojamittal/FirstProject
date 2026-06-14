@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Dummy Launcher</string>
+    <string name="action_settings">Beállítások</string>
+    <string name="hello_world">Hello Világ!</string>
+    <string name="title_about">Dummy Launcher</string>
+
+	<string name="error_launch_app">Az alkalmazás indítása nem lehetséges</string>
+   
+	<string name="launcher_welcome">Üdvözöljük az Android</string>
+	<string name="launcher_search">Google Keresés</string>
+	<string name="launcher_common">Alap alkalmazások</string>
+	<string name="launcher_google_apps">Google alkalmazások</string>
+	<string name="launcher_all_apps">Minden alkalmazás</string>
+	<string name="launcher_comm">Közösségi</string>
+	<string name="launcher_games">Játékok </string>
+	
+	<string name="applauncher_all">Minden alkalmazás</string>
+	
+    <string name="xda">Dummy Launcher az XDA-n</string>
+    <string name="xda_summary">Küldj visszajelzést, vagy jelentsd a hibákat a hivatalos topikban.</string>
+    <string name="github">Forráskód a GitHub-on</string>
+    <string name="github_summary">Fejleszd te magad az alkalmazást, vagy segíts a fordításban.</string>
+    <string name="paypal">Adomány PayPal-on keresztül</string>
+    <string name="paypal_summary">A PayPal adományok nem járnak semmilyen előnnyel, csak elősegítik a fejlesztést. Az alkalmazás ingyenes marad.</string>
+    <string name="settings_title">Beállítások</string>
+    <string name="settings_defaults_title">Alapértelmezések törlése</string>
+    <string name="settings_defaults_summary"> Töröld az alapértelmezést, hogy visszatérhess az előző/gyári launcher-hez.</string>
+</resources>
+
