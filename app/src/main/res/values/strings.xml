@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name">Dummy Launcher</string>
+    <string name="app_name">LaunchingPad</string>
     <string name="action_settings">Settings</string>
     <string name="hello_world">Hello world!</string>
-    <string name="title_about">Dummy Launcher</string>
+    <string name="title_about">LaunchingPad</string>
 
 	<string name="error_launch_app">Unable to launch this App</string>
 	<string name="error_more_themes">Detected more than one theme, selected one randomly. Uninstall the other themes.</string>
@@ -19,7 +19,7 @@
 	
 	<string name="applauncher_all">All your Apps</string>
 	
-    <string name="xda">Dummy Launcher at XDA</string>
+    <string name="xda">LaunchingPad at XDA</string>
     <string name="xda_summary">Give Feedback and report bugs at the official topic.</string>
     <string name="github">Open Source at GitHub</string>
     <string name="github_summary">You can code a new feature or translate the app.</string>

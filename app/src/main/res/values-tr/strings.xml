@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name">Dummy Launcher</string>
+    <string name="app_name">LaunchingPad</string>
     <string name="action_settings">Ayarlar</string>
     <string name="hello_world">Merhaba dünya!</string>
-    <string name="title_about">Dummy Launcher</string>
+    <string name="title_about">LaunchingPad</string>
 
 	<string name="error_launch_app">Bu uygulama başlatılamıyor</string>
 	<string name="error_more_themes">Birden fazla tema tespit edildi, rastgele bir tema seçildi, diğer temaları kaldırın.</string>
@@ -19,7 +19,7 @@
 	
 	<string name="applauncher_all">Tüm Uygulamalarınız</string>
 	
-    <string name="xda">XDA forumlarında Dummy Launcher</string>
+    <string name="xda">XDA forumlarında LaunchingPad</string>
     <string name="xda_summary">Resmi uygulama konusunda geri bildirim ve hata bildirimi yapınız.</string>
     <string name="github">GitHub üzerinde açık kaynak kodu</string>
     <string name="github_summary">Yeni özellikler kodlayabilir veya çeviri yapabilirsiniz.</string>

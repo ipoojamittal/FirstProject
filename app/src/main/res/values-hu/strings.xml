@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name">Dummy Launcher</string>
+    <string name="app_name">LaunchingPad</string>
     <string name="action_settings">Beállítások</string>
     <string name="hello_world">Hello Világ!</string>
-    <string name="title_about">Dummy Launcher</string>
+    <string name="title_about">LaunchingPad</string>
 
 	<string name="error_launch_app">Az alkalmazás indítása nem lehetséges</string>
    
@@ -18,7 +18,7 @@
 	
 	<string name="applauncher_all">Minden alkalmazás</string>
 	
-    <string name="xda">Dummy Launcher az XDA-n</string>
+    <string name="xda">LaunchingPad az XDA-n</string>
     <string name="xda_summary">Küldj visszajelzést, vagy jelentsd a hibákat a hivatalos topikban.</string>
     <string name="github">Forráskód a GitHub-on</string>
     <string name="github_summary">Fejleszd te magad az alkalmazást, vagy segíts a fordításban.</string>

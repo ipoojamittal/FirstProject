@@ -31,7 +31,7 @@
         </activity>
         <activity
             android:name="org.sferadev.dummylauncher.AboutActivity"
-            android:label="Dummy Launcher"
+            android:label="LaunchingPad"
             android:parentActivityName="org.sferadev.dummylauncher.LauncherActivity"
             android:theme="@android:style/Theme.Holo.Light"
             android:exported="true">

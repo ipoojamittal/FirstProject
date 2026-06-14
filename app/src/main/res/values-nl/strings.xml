@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name">Dummy Launcher</string>
+    <string name="app_name">LaunchingPad</string>
     <string name="action_Instellingen">Instellingen</string>
     <string name="hello_world">Hallo wereld!</string>
-    <string name="title_about">Dummy Launcher</string>
+    <string name="title_about">LaunchingPad</string>
 
 	<string name="error_launch_app">App openen mislukt</string>
    
@@ -18,7 +18,7 @@
 	
 	<string name="applauncher_all">Al je Apps</string>
 	
-    <string name="xda">Dummy Launcher op XDA</string>
+    <string name="xda">LaunchingPad op XDA</string>
     <string name="xda_summary">Geef feedback en meld fouten in het officiele onderwerp.</string>
     <string name="github">Open Source op GitHub</string>
     <string name="github_summary">Je kan een nieuwe optie programmeren of de app vertalen.</string>

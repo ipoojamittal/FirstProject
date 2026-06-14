@@ -1,9 +1,9 @@
 <resources>
 
-<string name="app_name">Dummy Launcher</string>
+<string name="app_name">LaunchingPad</string>
 <string name="action_settings">ρυθμίσεις</string>
 <string name="hello_world">Γεια σου κόσμε!</string>
-<string name="title_about">Dummy Launcher</string>
+<string name="title_about">LaunchingPad</string>
 
 <string name="error_launch_app">Αδυναμια εκκινησης αυτης της εφαρμογης</string>
 
@@ -17,7 +17,7 @@
 
 <string name="applauncher_all">Όλες η εφαρμογές</string>
 
-<string name="xda">Dummy Launcher στο XDA</string>
+<string name="xda">LaunchingPad στο XDA</string>
 <string name="xda_summary">Αφήστε σχόλια και τυχόν προβλήματα στο επίσημο topic.</string>
 <string name="github">Open Source στο GitHub</string>
 <string name="github_summary">Μπορείτε να φτιάξετε ένα νέο χαρακτηριστικό ή να μεταφράσετε το app</string>

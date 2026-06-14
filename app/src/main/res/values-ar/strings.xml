@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name">Dummy Launcher</string>
+    <string name="app_name">LaunchingPad</string>
     <string name="action_settings">الاعدادات</string>
     <string name="hello_world">مرحبا بك الى عالمنا</string>
     <string name="title_about">Dummy مشغل</string>

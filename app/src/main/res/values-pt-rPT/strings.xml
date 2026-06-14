@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
 
-    <string name="app_name">Dummy Launcher</string>
+    <string name="app_name">LaunchingPad</string>
     <string name="action_settings">Definições</string>
     <string name="hello_world">Olá Mundo!</string>
-    <string name="title_about">Dummy Launcher</string>
+    <string name="title_about">LaunchingPad</string>
 
 	<string name="error_launch_app">Não é possível iniciar esta aplicação</string>
    
@@ -18,7 +18,7 @@
 	
 	<string name="applauncher_all">Todas as tuas aplicações</string>
 	
-    <string name="xda">Dummy Launcher no XDA</string>
+    <string name="xda">LaunchingPad no XDA</string>
     <string name="xda_summary">Comenta e reporta defeitos no tópico oficial.</string>
     <string name="github">Open Source no GitHub</string>
     <string name="github_summary">Podes codificar um novo recurso ou traduzir a aplicação.</string>
